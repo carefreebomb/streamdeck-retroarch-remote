@@ -1,0 +1,62 @@
+{
+	"Name": "RetroArch Remote",
+	"Version": "0.1.0.0",
+	"Author": "CareFreeBomb",
+	"Actions": [
+		{
+			"Name": "Counter",
+			"UUID": "com.carefreebomb.retroarch-remote.increment",
+			"Icon": "imgs/actions/counter/icon",
+			"Tooltip": "Displays a count, which increments by one on press.",
+			"PropertyInspectorPath": "ui/increment-counter.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/counter/key",
+					"TitleAlignment": "middle"
+				}
+			]
+		}, {
+            "Name": "Pause Toggle",
+            "UUID": "com.carefreebomb.retroarch-remote.pause-toggle",
+            "Icon": "imgs/actions/counter/icon",
+            "Tooltip": "Toggles whether the current game is paused.",
+            "PropertyInspectorPath": "ui/pause-toggle.html",
+            "Controllers": [
+                "Keypad"
+            ],
+            "States": [
+                {
+                    "Image": "imgs/actions/pause-toggle/key",
+                    "TitleAlignment": "middle"
+                }
+            ]
+        }
+	],
+	"Category": "RetroArch Remote",
+	"CategoryIcon": "imgs/plugin/category-icon",
+	"CodePath": "bin/plugin.js",
+	"Description": "Control save states, turbo speed, pause toggles, and more in RetroArch",
+	"Icon": "imgs/plugin/marketplace",
+	"SDKVersion": 3,
+	"Software": {
+		"MinimumVersion": "6.9"
+	},
+	"OS": [
+		{
+			"Platform": "mac",
+			"MinimumVersion": "12"
+		},
+		{
+			"Platform": "windows",
+			"MinimumVersion": "10"
+		}
+	],
+	"Nodejs": {
+		"Version": "20",
+		"Debug": "enabled"
+	},
+	"UUID": "com.carefreebomb.retroarch-remote"
+}
